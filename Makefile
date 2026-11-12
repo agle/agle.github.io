@@ -8,4 +8,4 @@ sb:
 	chmod +x sb
 
 watch: sb
-	./sb -- --preview 8000 --title agle
+	./sb -- --preview 8000 --title agle --url https://localhost:8080 --prelude prelude.lua
