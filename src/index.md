@@ -36,6 +36,8 @@ only hope to emulate.
 
 #### Talks
 
+- Translation Validation for Binary Decompilation
+  - December 2026, [SAPLING26](https://comp.anu.edu.au/sapling/2026/index.html), ANU, Canberra
 - Validated Binary Decompilation Without Tears
   - September 2026, FMCAD, Graz Austria (Remote)
 - Boogie-Backed Translation Validation for Decompilation 
